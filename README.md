@@ -1,44 +1,30 @@
-# Mintlify Starter Kit
+# Documentation Starter
 
-Use the starter kit to get your docs deployed and ready to customize.
+A Mintlify starter documentation site retained as a learning/template repository. It contains example guides, navigation, MDX components and a sample OpenAPI plant-store reference. The API examples do not implement a running backend.
 
-Click the green **Use this template** button at the top of this repo to copy the Mintlify starter kit. The starter kit contains examples with
+## Run locally
 
-- Guide pages
-- Navigation
-- Customizations
-- API reference pages
-- Use of popular components
+1. Install Node.js LTS and Git.
+2. Clone `https://github.com/mohsinkhawaja/docs.git` (or download/extract the ZIP).
+3. Open a terminal in the folder containing `docs.json`.
 
-**[Follow the full quickstart guide](https://starter.mintlify.com/quickstart)**
-
-## Development
-
-Install the [Mintlify CLI](https://www.npmjs.com/package/mint) to preview your documentation changes locally. To install, use the following command:
-
-```
-npm i -g mint
-```
-
-Run the following command at the root of your documentation, where your `docs.json` is located:
-
-```
+```sh
+npm install -g mint
 mint dev
 ```
 
-View your local preview at `http://localhost:3000`.
+Open the URL printed by the CLI (normally http://localhost:3000). The local preview does not require deploying a paid service. See [Mintlify's documentation](https://mintlify.com/docs/installation) for current CLI prerequisites.
 
-## Publishing changes
+## Edit the content
 
-Install our GitHub app from your [dashboard](https://dashboard.mintlify.com/settings/organization/github-app) to propagate changes from your repo to your deployment. Changes are deployed to production automatically after pushing to the default branch.
+- `docs.json`: name, navigation, colors, logos and site settings.
+- `index.mdx`, `quickstart.mdx`, `development.mdx`: introductory pages.
+- `essentials/`: reusable MDX/component examples.
+- `api-reference/openapi.json`: sample API specification, not a live API implementation.
+- `images/`, `logo/`, `snippets/`: shared media and content.
 
-## Need help?
+Keep navigation page names matched to real `.mdx` files. Replace example branding, provider links and API endpoints before presenting this as product documentation. Publishing needs your own hosting account/configuration and is separate from running the local preview.
 
-### Troubleshooting
+## Attribution
 
-- If your dev environment isn't running: Run `mint update` to ensure you have the most recent version of the CLI.
-- If a page loads as a 404: Make sure you are running in a folder with a valid `docs.json`.
-
-### Resources
-- [Mintlify documentation](https://mintlify.com/docs)
-- [Mintlify community](https://mintlify.com/community)
+Based on the Mintlify starter kit. Original template/provider links are retained in the source; this is not a claim that Mohsin authored the Mintlify documentation platform or sample API service.
